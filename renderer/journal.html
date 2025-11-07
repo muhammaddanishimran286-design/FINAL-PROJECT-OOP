@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Quran Journal — My Journal</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">📖 Quran Journal</div>
+      <nav>
+        <a href="index.html">Surah</a>
+        <a class="active" href="journal.html">My Journal</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h2>My Quran Journal</h2>
+
+      <div id="currentSurahBox" class="info-box">
+        <!-- will show "You are journaling for Surah Al-Baqarah (2)" -->
+      </div>
+
+      <form id="journalForm" class="journal-form">
+        <input type="hidden" id="entryId" />
+        <div>
+          <label>Surah Number</label>
+          <input type="text" id="surahNo" readonly />
+        </div>
+        <div>
+          <label>Surah Name</label>
+          <input type="text" id="surahName" readonly />
+        </div>
+        <div>
+          <label>Ayah Completed</label>
+          <input type="number" id="ayahDone" min="0" placeholder="e.g. 5" />
+        </div>
+        <div>
+          <label>Reflection / Notes</label>
+          <textarea id="note" rows="3" placeholder="Write your reflection here..."></textarea>
+        </div>
+        <button type="submit" id="saveBtn">Save</button>
+        <button type="button" id="cancelBtn" class="secondary">Cancel</button>
+      </form>
+
+      <h3>Saved Notes</h3>
+      <table class="journal-table">
+        <thead>
+          <tr>
+            <th>Surah No</th>
+            <th>Surah Name</th>
+            <th>Ayah Done</th>
+            <th>Note</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="journalTableBody">
+          <!-- filled by journal.js -->
+        </tbody>
+      </table>
+
+      <div id="msg" class="msg" style="display:none;"></div>
+    </main>
+
+    <script src="journal.js"></script>
+  </body>
+</html>

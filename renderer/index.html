@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Quran Journal — Surah Browser</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">📖 Quran Journal</div>
+      <nav>
+        <a class="active" href="index.html">Surah</a>
+        <a href="journal.html">My Journal</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h2>Surah List</h2>
+      <input id="searchBox" type="text" placeholder="Search surah by name..." />
+
+      <div id="err" class="error" style="display:none;"></div>
+
+      <div id="surahList" class="surah-grid">
+        <!-- surah cards will be inserted by surah.js -->
+      </div>
+    </main>
+
+    <script src="surah.js"></script>
+  </body>
+</html>
